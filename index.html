@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تحميل التطبيق</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .card {
+            background: rgba(255,255,255,0.08);
+            padding: 30px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            opacity: 0.9;
+            font-size: 15px;
+        }
+        a.download {
+            display: block;
+            margin-top: 25px;
+            padding: 15px;
+            background: #4caf50;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        a.download:hover {
+            background: #43a047;
+        }
+        .note {
+            margin-top: 15px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>تحميل التطبيق</h1>
+    <p>اضغط الزر بالأسفل لتحميل آخر إصدار من التطبيق مباشرة.</p>
+
+    <a class="download" href="app-release-2.apk" download>
+        ⬇ تحميل التطبيق
+    </a>
+
+    <div class="note">
+        قد تحتاج لتفعيل "السماح من هذا المصدر" عند التثبيت
+    </div>
+</div>
+
+</body>
+</html>
